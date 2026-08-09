@@ -1,0 +1,35 @@
+{
+  "name": "safarsathi-backend",
+  "version": "1.0.0",
+  "description": "SafarSathi Backend - Real-Time Public Transport Tracking Engine for Small Cities (Punjab Govt Challenge IDSVH26003)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "node test/testEngine.js",
+    "tunnel": "npx localtunnel --port 3000 --subdomain safarsathi-punjab-api"
+  },
+  "keywords": [
+    "transport-tracking",
+    "real-time",
+    "gtfs",
+    "socket.io",
+    "turf",
+    "gis",
+    "punjab",
+    "safarsathi"
+  ],
+  "author": "SafarSathi Backend Team (BE-1, BE-2, BE-3)",
+  "license": "ISC",
+  "dependencies": {
+    "@turf/turf": "^7.1.0",
+    "archiver": "^7.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "redis": "^4.7.0",
+    "socket.io": "^4.8.1"
+  }
+}
